@@ -1,1 +1,1 @@
-https://linktr.ee/selmerbot
+[Discord Invite Link](https://discord.com/oauth2/authorize?client_id=944046902415093760&scope=bot&permissions=517916318785)

@@ -9,4 +9,5 @@ Created by ION606
 * karaoke - Sing your least-favorite song with your favorite person, me!
 * links - A helpful list of links to all of Selmer's wonderful websites
 * quotes - Selmer Bot will give you a quote (some of them were even said by the IRL counterpart!)
-* scraper - scrapes a web page and pasts it into chat
+* scraper - Selmer bot will scrape a web page and paste it into chat
+* playaudio [play, pause, unpause, stop] [link, search terms] - Selmer Bot will join your VC and play whatever song you requested

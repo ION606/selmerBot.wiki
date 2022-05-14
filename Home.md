@@ -1,7 +1,7 @@
 Welcome to the SelmerBot wiki!
 Created by ION606
 
-**Misc. Commands:**
+***Misc. Commands:***
 * test - See if the bot is online
 * profile - Posts a description of Monsieur Sleemer himself
 * extraCredit - Selmer Bot Dm's you for some *AHEM* extra credit

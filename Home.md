@@ -1,6 +1,7 @@
 Welcome to the SelmerBot wiki!
 Created by ION606
 
+***
 ***Misc. Commands:***
 * test - See if the bot is online
 * profile - Posts a description of Monsieur Sleemer himself
@@ -11,6 +12,8 @@ Created by ION606
 * scraper - Selmer bot will scrape a web page and paste it into chat
 * playaudio [play, pause, unpause, stop] [link, search terms] - Selmer Bot will join your VC and play whatever song you requested
 
+
+***
 ***Inventory Commands***
 * inventory - Selmer Bot will tell you what items you have
 * buy - Buy an item from the shop

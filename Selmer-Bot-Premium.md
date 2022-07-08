@@ -6,7 +6,7 @@
 ***
 
 ### Benefits
-For now, just the _chat_ command but more features are coming soon!
+For now, just the [AI Chat](https://github.com/ION606/selmerBot/wiki/AI-and-Chat) feature, but more features are coming soon!
 
 ***
 

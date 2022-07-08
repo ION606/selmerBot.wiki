@@ -1,4 +1,4 @@
-# Every Uncategorized Selmer Bot Command
+### Every Uncategorized Selmer Bot Command
 * _test_ - See if the bot is online
 * _profile_ - Posts a description of Monsieur Sleemer himself
 * _arrow_ - Engage in a trademarked Selmer activity and throw an arrow at a trash can (a bit laggy though)

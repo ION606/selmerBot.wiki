@@ -1,4 +1,4 @@
-# Commands
+### Commands
 * inventory - Selmer Bot will tell you what items you have
 * buy - Buy an item from the shop
 * shop [type] [page number] - Lists the shop by topic and page number

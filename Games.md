@@ -12,7 +12,7 @@
 **Battle**
 * Command: _game battle <opponent>_
 * Game Use weapons, defend and use potions to heal!
-* _DISCLAIMER: COMING SOON_
+* _COMING SOON_
 
 
 

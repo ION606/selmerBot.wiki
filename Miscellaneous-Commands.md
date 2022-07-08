@@ -10,3 +10,5 @@
 * _playaudio [play, pause, unpause, stop] [URL **or** search terms]_ - Selmer Bot will join your VC and play whatever song you requested
 * _meme_ - Selmer Bot will post a random meme from reddit
 * _react_ - Selmer Bot will react to a message with a phrase or single emoji
+
+***

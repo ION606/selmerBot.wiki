@@ -7,4 +7,4 @@
 For now, just the _chat_ command but more features are coming soon!
 
 ### Disclaimer
-_Selmer Bot uses Stripe to manage payments. Read more at *https://stripe.com/ *_
+_Selmer Bot uses Stripe to manage payments. Read more at https://stripe.com/_

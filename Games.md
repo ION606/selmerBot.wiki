@@ -1,6 +1,6 @@
 ### Commands
 * _game help_ - get help with game commands
-* _game <game> [other player(s)] - start a game
+* _game <game> [other player(s)]_ - start a game
 
 ***
 ### Games

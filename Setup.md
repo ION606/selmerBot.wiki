@@ -20,3 +20,7 @@
 ### Notes
 * When setting the log severity, setting the tier will also include **all higher tiers**
     * For example, using _!setup log\_severity none_ will log things from every severity
+
+
+
+***

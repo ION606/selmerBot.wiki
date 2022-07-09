@@ -10,10 +10,10 @@
 
 ### Command Severity Levels
 
-none - _unmute, unban_
-low - _mute_
-medium - _kick_
-high - _ban_
+* none - _unmute, unban_
+* low - _mute_
+* medium - _kick_
+* high - _ban_
 
 ***
 

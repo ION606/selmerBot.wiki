@@ -7,7 +7,7 @@
 * _karaoke [URL]_ - Sing your least-favorite song with your favorite person, me!
 * _links_ - A helpful list of links to all of Selmer's wonderful websites
 * _scraper [URL]_ - Selmer bot will scrape a web page and paste it into chat
-* _playaudio [play, pause, unpause, stop] [URL **or** search terms]_ - Selmer Bot will join your VC and play whatever song you requested
+* _audio [URL **or** search terms]_ - Selmer Bot will join your VC and play whatever song you requested
 * _meme_ - Selmer Bot will post a random meme from reddit
 * _react_ - Selmer Bot will react to a message with a phrase or single emoji
 

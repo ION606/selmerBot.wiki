@@ -11,8 +11,12 @@
 
 **Battle**
 * Command: _game battle <opponent>_
-* Game Use weapons, defend and use potions to heal!
+* Game: Use weapons, defend and use potions to heal!
 * _COMING SOON_
+
+**Trivia**
+* Command: _!game trivia [difficulty (easy, medium, hard)] [topic] [time]_
+* Game: Play a game of Trivia with yourself or others by typing your answer to the question into chat before the timer runs out!
 
 
 

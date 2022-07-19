@@ -15,7 +15,7 @@
 * _COMING SOON_
 
 **Trivia**
-* Command: _!game trivia [difficulty (easy, medium, hard)] [topic] [time]_
+* Command: _game trivia [difficulty (easy, medium, hard)] [topic] [time]_
 * Game: Play a game of Trivia with yourself or others by typing your answer to the question into chat before the timer runs out!
 
 

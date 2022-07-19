@@ -21,3 +21,4 @@
 
 
 ***
+[XP Reference Sheet](https://github.com/ION606/selmerBot/wiki/Inventory-Levels-and-XP-reference-sheet)

@@ -1,10 +1,10 @@
 ### Commands
 * _setup help [welcome, logs]_ - Get help using various setup commands
-* _setup welcome_channel [channel name]_ - Set a welcome channel
-* _setup welcome_message [message]_ - Set a welcome message
-* _setup keep_logs [true, false]_ - Toggle logging in your server
-* _setup log_channel [channel name]_ - Set the logging channel
-* _setup log_severity [none, low, medium, high]_ - set the log severity (See the Notes section for more info)
+* _setup welcome_channel \<channel name>_ - Set a welcome channel
+* _setup welcome_message \<message>_ - Set a welcome message
+* _setup keep_logs \<true, false>_ - Toggle moderation logging in your server
+* _setup log_channel \<channel name>_ - Set the logging channel
+* _setup log_severity \<none, low, medium, high>_ - set the log severity threshold (See the Notes section for more info)
 
 ***
 

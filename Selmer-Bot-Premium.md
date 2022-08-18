@@ -6,7 +6,12 @@
 ***
 
 ### Benefits
-For now, just the [AI Chat](https://github.com/ION606/selmerBot/wiki/AI-and-Chat) feature, but more features are coming soon!
+Use Selmer Bot's [AI Chat](https://github.com/ION606/selmerBot/wiki/AI-and-Chat) feature, complete with semi-accurate IRL data and references galore!
+Take advantage of Selmer Bot's Reminder feature to keep track of your events and ping you or your server (complete with pingable role and channel)!
+
+***
+### Reminder Commands
+* _!reminders_ - yup, that's it! The rest is handled through intuitive buttons and in-app forms!
 
 ***
 

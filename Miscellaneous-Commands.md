@@ -10,6 +10,6 @@
 * _audio \<URL **or** search terms>_ - Selmer Bot will join your VC and play whatever song you requested
 * _meme_ - Selmer Bot will post a random meme from reddit
 * _react_ - Selmer Bot will react to a message with a phrase or single emoji
-* _stocks \<stock_name, 'hours'> \<trade, quote, bars> [after]_ - Have Selmer Bot give you "current" stock prices
+* _stocks \<stock_name, 'hours'> \<trade, quote, bars> [after]_ - Have Selmer Bot give you current stock prices (powered by Alpaca)
 
 ***

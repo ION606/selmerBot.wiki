@@ -1,6 +1,6 @@
 ### Commands
-* _!asearch \<anime name> [~stats or ~fancy or ~summary]_ - Selmer bot gives you info on an anime
-* _!msearch \<manga name> [~stats or ~fancy or ~summary]_ - Selmer bot gives you info on a manga
+* _asearch \<anime name> [stats or fancy or summary]_ - Selmer bot gives you info on an anime
+* _msearch \<manga name> [stats or fancy or summary]_ - Selmer bot gives you info on a manga
 
 
 
